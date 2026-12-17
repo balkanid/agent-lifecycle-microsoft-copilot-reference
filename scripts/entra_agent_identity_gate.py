@@ -126,7 +126,6 @@ def create_input(owner: str, integration_id: str, name: str) -> dict:
         **duration_input(),
         "payload": {
             "entity": {
-                "provisioningOption": "app",
                 "integrationId": integration_id,
                 "sourceType": env_optional("ENTRA_SOURCE_TYPE", "entra service principal"),
                 "name": name,
